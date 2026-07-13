@@ -1,0 +1,402 @@
+[
+  {
+    "id": "msme-001",
+    "businessName": "Bharat Forge Precision Works",
+    "sector": "Auto Components",
+    "udyamVintageMonths": 72,
+    "gst": { "filingRegularityPct": 97, "turnoverTrend3mPct": 28, "gstr3bOnTimePct": 95, "avgMonthlyTurnover": 1800000 },
+    "bank": { "avgMonthlyBalance": 2200000, "inflowVolatilityIndex": 14, "inflowOutflowRatio": 1.52, "bounceCount6m": 0 },
+    "epfo": { "headcount": 48, "headcountTrend6mPct": 12 },
+    "tredsUsagePct": 72
+  },
+  {
+    "id": "msme-002",
+    "businessName": "Sunrise Textile Mills Pvt Ltd",
+    "sector": "Textiles",
+    "udyamVintageMonths": 84,
+    "gst": { "filingRegularityPct": 98, "turnoverTrend3mPct": 22, "gstr3bOnTimePct": 96, "avgMonthlyTurnover": 2500000 },
+    "bank": { "avgMonthlyBalance": 3100000, "inflowVolatilityIndex": 12, "inflowOutflowRatio": 1.58, "bounceCount6m": 0 },
+    "epfo": { "headcount": 92, "headcountTrend6mPct": 8 },
+    "tredsUsagePct": 80
+  },
+  {
+    "id": "msme-003",
+    "businessName": "Anand Agro Foods",
+    "sector": "Food Processing",
+    "udyamVintageMonths": 60,
+    "gst": { "filingRegularityPct": 95, "turnoverTrend3mPct": 35, "gstr3bOnTimePct": 93, "avgMonthlyTurnover": 1400000 },
+    "bank": { "avgMonthlyBalance": 1900000, "inflowVolatilityIndex": 18, "inflowOutflowRatio": 1.44, "bounceCount6m": 0 },
+    "epfo": { "headcount": 34, "headcountTrend6mPct": 18 },
+    "tredsUsagePct": 65
+  },
+  {
+    "id": "msme-004",
+    "businessName": "KP Engineering Works",
+    "sector": "Manufacturing",
+    "udyamVintageMonths": 66,
+    "gst": { "filingRegularityPct": 93, "turnoverTrend3mPct": 18, "gstr3bOnTimePct": 91, "avgMonthlyTurnover": 1200000 },
+    "bank": { "avgMonthlyBalance": 1600000, "inflowVolatilityIndex": 20, "inflowOutflowRatio": 1.38, "bounceCount6m": 1 },
+    "epfo": { "headcount": 27, "headcountTrend6mPct": 7 },
+    "tredsUsagePct": 58
+  },
+  {
+    "id": "msme-005",
+    "businessName": "Lakshmi Garments Export House",
+    "sector": "Textiles",
+    "udyamVintageMonths": 54,
+    "gst": { "filingRegularityPct": 96, "turnoverTrend3mPct": 32, "gstr3bOnTimePct": 94, "avgMonthlyTurnover": 2100000 },
+    "bank": { "avgMonthlyBalance": 2500000, "inflowVolatilityIndex": 15, "inflowOutflowRatio": 1.49, "bounceCount6m": 0 },
+    "epfo": { "headcount": 65, "headcountTrend6mPct": 14 },
+    "tredsUsagePct": 75
+  },
+  {
+    "id": "msme-006",
+    "businessName": "Metro Trade International",
+    "sector": "Trading",
+    "udyamVintageMonths": 48,
+    "gst": { "filingRegularityPct": 92, "turnoverTrend3mPct": 25, "gstr3bOnTimePct": 90, "avgMonthlyTurnover": 3200000 },
+    "bank": { "avgMonthlyBalance": 2800000, "inflowVolatilityIndex": 22, "inflowOutflowRatio": 1.42, "bounceCount6m": 1 },
+    "epfo": { "headcount": 18, "headcountTrend6mPct": 11 },
+    "tredsUsagePct": 62
+  },
+  {
+    "id": "msme-007",
+    "businessName": "Saraswati Handicraft Emporium",
+    "sector": "Handicrafts",
+    "udyamVintageMonths": 78,
+    "gst": { "filingRegularityPct": 94, "turnoverTrend3mPct": 20, "gstr3bOnTimePct": 92, "avgMonthlyTurnover": 800000 },
+    "bank": { "avgMonthlyBalance": 1100000, "inflowVolatilityIndex": 24, "inflowOutflowRatio": 1.35, "bounceCount6m": 0 },
+    "epfo": { "headcount": 22, "headcountTrend6mPct": 9 },
+    "tredsUsagePct": 55
+  },
+  {
+    "id": "msme-008",
+    "businessName": "Zeal Tech Solutions",
+    "sector": "Services",
+    "udyamVintageMonths": 42,
+    "gst": { "filingRegularityPct": 97, "turnoverTrend3mPct": 40, "gstr3bOnTimePct": 96, "avgMonthlyTurnover": 950000 },
+    "bank": { "avgMonthlyBalance": 1350000, "inflowVolatilityIndex": 16, "inflowOutflowRatio": 1.55, "bounceCount6m": 0 },
+    "epfo": { "headcount": 31, "headcountTrend6mPct": 20 },
+    "tredsUsagePct": 70
+  },
+  {
+    "id": "msme-009",
+    "businessName": "Rajasthan Spice House",
+    "sector": "Food Processing",
+    "udyamVintageMonths": 44,
+    "gst": { "filingRegularityPct": 88, "turnoverTrend3mPct": 15, "gstr3bOnTimePct": 84, "avgMonthlyTurnover": 620000 },
+    "bank": { "avgMonthlyBalance": 780000, "inflowVolatilityIndex": 32, "inflowOutflowRatio": 1.25, "bounceCount6m": 1 },
+    "epfo": { "headcount": 14, "headcountTrend6mPct": 7 },
+    "tredsUsagePct": 35
+  },
+  {
+    "id": "msme-010",
+    "businessName": "Deccan Auto Components",
+    "sector": "Auto Components",
+    "udyamVintageMonths": 38,
+    "gst": { "filingRegularityPct": 85, "turnoverTrend3mPct": 12, "gstr3bOnTimePct": 82, "avgMonthlyTurnover": 900000 },
+    "bank": { "avgMonthlyBalance": 1050000, "inflowVolatilityIndex": 28, "inflowOutflowRatio": 1.28, "bounceCount6m": 2 },
+    "epfo": { "headcount": 23, "headcountTrend6mPct": 5 },
+    "tredsUsagePct": 42
+  },
+  {
+    "id": "msme-011",
+    "businessName": "Narmada Handloom Weaves",
+    "sector": "Textiles",
+    "udyamVintageMonths": 50,
+    "gst": { "filingRegularityPct": 84, "turnoverTrend3mPct": 8, "gstr3bOnTimePct": 80, "avgMonthlyTurnover": 480000 },
+    "bank": { "avgMonthlyBalance": 620000, "inflowVolatilityIndex": 35, "inflowOutflowRatio": 1.20, "bounceCount6m": 2 },
+    "epfo": { "headcount": 16, "headcountTrend6mPct": 4 },
+    "tredsUsagePct": 28
+  },
+  {
+    "id": "msme-012",
+    "businessName": "Hindustan Metal Fabricators",
+    "sector": "Manufacturing",
+    "udyamVintageMonths": 36,
+    "gst": { "filingRegularityPct": 86, "turnoverTrend3mPct": 10, "gstr3bOnTimePct": 83, "avgMonthlyTurnover": 750000 },
+    "bank": { "avgMonthlyBalance": 880000, "inflowVolatilityIndex": 30, "inflowOutflowRatio": 1.22, "bounceCount6m": 1 },
+    "epfo": { "headcount": 19, "headcountTrend6mPct": 6 },
+    "tredsUsagePct": 38
+  },
+  {
+    "id": "msme-013",
+    "businessName": "Ganga General Traders",
+    "sector": "Trading",
+    "udyamVintageMonths": 32,
+    "gst": { "filingRegularityPct": 80, "turnoverTrend3mPct": 6, "gstr3bOnTimePct": 78, "avgMonthlyTurnover": 550000 },
+    "bank": { "avgMonthlyBalance": 640000, "inflowVolatilityIndex": 38, "inflowOutflowRatio": 1.15, "bounceCount6m": 2 },
+    "epfo": { "headcount": 8, "headcountTrend6mPct": 0 },
+    "tredsUsagePct": 20
+  },
+  {
+    "id": "msme-014",
+    "businessName": "Coimbatore Precision Tools",
+    "sector": "Manufacturing",
+    "udyamVintageMonths": 46,
+    "gst": { "filingRegularityPct": 89, "turnoverTrend3mPct": 14, "gstr3bOnTimePct": 86, "avgMonthlyTurnover": 1100000 },
+    "bank": { "avgMonthlyBalance": 1200000, "inflowVolatilityIndex": 26, "inflowOutflowRatio": 1.30, "bounceCount6m": 1 },
+    "epfo": { "headcount": 29, "headcountTrend6mPct": 8 },
+    "tredsUsagePct": 45
+  },
+  {
+    "id": "msme-015",
+    "businessName": "Tulsi Organic Foods",
+    "sector": "Food Processing",
+    "udyamVintageMonths": 28,
+    "gst": { "filingRegularityPct": 78, "turnoverTrend3mPct": 18, "gstr3bOnTimePct": 76, "avgMonthlyTurnover": 420000 },
+    "bank": { "avgMonthlyBalance": 500000, "inflowVolatilityIndex": 40, "inflowOutflowRatio": 1.18, "bounceCount6m": 2 },
+    "epfo": { "headcount": 11, "headcountTrend6mPct": 9 },
+    "tredsUsagePct": 25
+  },
+  {
+    "id": "msme-016",
+    "businessName": "Sriram IT & BPO Services",
+    "sector": "Services",
+    "udyamVintageMonths": 34,
+    "gst": { "filingRegularityPct": 91, "turnoverTrend3mPct": 22, "gstr3bOnTimePct": 88, "avgMonthlyTurnover": 680000 },
+    "bank": { "avgMonthlyBalance": 820000, "inflowVolatilityIndex": 22, "inflowOutflowRatio": 1.32, "bounceCount6m": 1 },
+    "epfo": { "headcount": 24, "headcountTrend6mPct": 10 },
+    "tredsUsagePct": 40
+  },
+  {
+    "id": "msme-017",
+    "businessName": "Punjab Woolen Mills",
+    "sector": "Textiles",
+    "udyamVintageMonths": 56,
+    "gst": { "filingRegularityPct": 87, "turnoverTrend3mPct": 9, "gstr3bOnTimePct": 85, "avgMonthlyTurnover": 880000 },
+    "bank": { "avgMonthlyBalance": 1020000, "inflowVolatilityIndex": 28, "inflowOutflowRatio": 1.26, "bounceCount6m": 1 },
+    "epfo": { "headcount": 32, "headcountTrend6mPct": 3 },
+    "tredsUsagePct": 32
+  },
+  {
+    "id": "msme-018",
+    "businessName": "Eastern Craft Works",
+    "sector": "Handicrafts",
+    "udyamVintageMonths": 40,
+    "gst": { "filingRegularityPct": 82, "turnoverTrend3mPct": 11, "gstr3bOnTimePct": 80, "avgMonthlyTurnover": 360000 },
+    "bank": { "avgMonthlyBalance": 430000, "inflowVolatilityIndex": 36, "inflowOutflowRatio": 1.17, "bounceCount6m": 2 },
+    "epfo": { "headcount": 9, "headcountTrend6mPct": 5 },
+    "tredsUsagePct": 18
+  },
+  {
+    "id": "msme-019",
+    "businessName": "Prakash Agro Trading Co",
+    "sector": "Trading",
+    "udyamVintageMonths": 30,
+    "gst": { "filingRegularityPct": 76, "turnoverTrend3mPct": 7, "gstr3bOnTimePct": 74, "avgMonthlyTurnover": 720000 },
+    "bank": { "avgMonthlyBalance": 580000, "inflowVolatilityIndex": 42, "inflowOutflowRatio": 1.12, "bounceCount6m": 2 },
+    "epfo": { "headcount": 6, "headcountTrend6mPct": 0 },
+    "tredsUsagePct": 22
+  },
+  {
+    "id": "msme-020",
+    "businessName": "Coastal Fisheries Exports",
+    "sector": "Food Processing",
+    "udyamVintageMonths": 42,
+    "gst": { "filingRegularityPct": 83, "turnoverTrend3mPct": 16, "gstr3bOnTimePct": 81, "avgMonthlyTurnover": 960000 },
+    "bank": { "avgMonthlyBalance": 1100000, "inflowVolatilityIndex": 34, "inflowOutflowRatio": 1.24, "bounceCount6m": 1 },
+    "epfo": { "headcount": 18, "headcountTrend6mPct": 4 },
+    "tredsUsagePct": 30
+  },
+  {
+    "id": "msme-021",
+    "businessName": "Vinayak Auto Spares Hub",
+    "sector": "Auto Components",
+    "udyamVintageMonths": 24,
+    "gst": { "filingRegularityPct": 72, "turnoverTrend3mPct": 5, "gstr3bOnTimePct": 70, "avgMonthlyTurnover": 480000 },
+    "bank": { "avgMonthlyBalance": 380000, "inflowVolatilityIndex": 44, "inflowOutflowRatio": 1.08, "bounceCount6m": 3 },
+    "epfo": { "headcount": 7, "headcountTrend6mPct": -3 },
+    "tredsUsagePct": 15
+  },
+  {
+    "id": "msme-022",
+    "businessName": "Dilli Haat Export Crafts",
+    "sector": "Handicrafts",
+    "udyamVintageMonths": 36,
+    "gst": { "filingRegularityPct": 79, "turnoverTrend3mPct": 13, "gstr3bOnTimePct": 77, "avgMonthlyTurnover": 290000 },
+    "bank": { "avgMonthlyBalance": 320000, "inflowVolatilityIndex": 38, "inflowOutflowRatio": 1.16, "bounceCount6m": 2 },
+    "epfo": { "headcount": 5, "headcountTrend6mPct": 0 },
+    "tredsUsagePct": 20
+  },
+  {
+    "id": "msme-023",
+    "businessName": "Himalayan Herb Products",
+    "sector": "Food Processing",
+    "udyamVintageMonths": 18,
+    "gst": { "filingRegularityPct": 65, "turnoverTrend3mPct": -2, "gstr3bOnTimePct": 62, "avgMonthlyTurnover": 220000 },
+    "bank": { "avgMonthlyBalance": 160000, "inflowVolatilityIndex": 55, "inflowOutflowRatio": 0.98, "bounceCount6m": 3 },
+    "epfo": { "headcount": 5, "headcountTrend6mPct": -5 },
+    "tredsUsagePct": 8
+  },
+  {
+    "id": "msme-024",
+    "businessName": "Aakash Steel Fabricators",
+    "sector": "Manufacturing",
+    "udyamVintageMonths": 20,
+    "gst": { "filingRegularityPct": 58, "turnoverTrend3mPct": 2, "gstr3bOnTimePct": 55, "avgMonthlyTurnover": 310000 },
+    "bank": { "avgMonthlyBalance": 180000, "inflowVolatilityIndex": 58, "inflowOutflowRatio": 1.02, "bounceCount6m": 4 },
+    "epfo": { "headcount": 8, "headcountTrend6mPct": -8 },
+    "tredsUsagePct": 10
+  },
+  {
+    "id": "msme-025",
+    "businessName": "Triveni Silk House",
+    "sector": "Textiles",
+    "udyamVintageMonths": 14,
+    "gst": { "filingRegularityPct": 62, "turnoverTrend3mPct": 4, "gstr3bOnTimePct": 60, "avgMonthlyTurnover": 260000 },
+    "bank": { "avgMonthlyBalance": 140000, "inflowVolatilityIndex": 52, "inflowOutflowRatio": 1.01, "bounceCount6m": 3 },
+    "epfo": { "headcount": 6, "headcountTrend6mPct": 0 },
+    "tredsUsagePct": 5
+  },
+  {
+    "id": "msme-026",
+    "businessName": "KSK Trading Ventures",
+    "sector": "Trading",
+    "udyamVintageMonths": 22,
+    "gst": { "filingRegularityPct": 68, "turnoverTrend3mPct": 1, "gstr3bOnTimePct": 65, "avgMonthlyTurnover": 390000 },
+    "bank": { "avgMonthlyBalance": 200000, "inflowVolatilityIndex": 50, "inflowOutflowRatio": 1.04, "bounceCount6m": 3 },
+    "epfo": { "headcount": 4, "headcountTrend6mPct": -2 },
+    "tredsUsagePct": 12
+  },
+  {
+    "id": "msme-027",
+    "businessName": "Brindavan IT Services",
+    "sector": "Services",
+    "udyamVintageMonths": 16,
+    "gst": { "filingRegularityPct": 70, "turnoverTrend3mPct": 8, "gstr3bOnTimePct": 68, "avgMonthlyTurnover": 280000 },
+    "bank": { "avgMonthlyBalance": 220000, "inflowVolatilityIndex": 46, "inflowOutflowRatio": 1.06, "bounceCount6m": 2 },
+    "epfo": { "headcount": 7, "headcountTrend6mPct": 3 },
+    "tredsUsagePct": 10
+  },
+  {
+    "id": "msme-028",
+    "businessName": "Madurai Craft Studio",
+    "sector": "Handicrafts",
+    "udyamVintageMonths": 20,
+    "gst": { "filingRegularityPct": 60, "turnoverTrend3mPct": -4, "gstr3bOnTimePct": 57, "avgMonthlyTurnover": 140000 },
+    "bank": { "avgMonthlyBalance": 95000, "inflowVolatilityIndex": 60, "inflowOutflowRatio": 0.97, "bounceCount6m": 4 },
+    "epfo": { "headcount": 3, "headcountTrend6mPct": -6 },
+    "tredsUsagePct": 5
+  },
+  {
+    "id": "msme-029",
+    "businessName": "Aravali Mining Tools",
+    "sector": "Manufacturing",
+    "udyamVintageMonths": 26,
+    "gst": { "filingRegularityPct": 64, "turnoverTrend3mPct": -1, "gstr3bOnTimePct": 62, "avgMonthlyTurnover": 350000 },
+    "bank": { "avgMonthlyBalance": 195000, "inflowVolatilityIndex": 52, "inflowOutflowRatio": 1.00, "bounceCount6m": 3 },
+    "epfo": { "headcount": 10, "headcountTrend6mPct": -4 },
+    "tredsUsagePct": 8
+  },
+  {
+    "id": "msme-030",
+    "businessName": "New Delhi Garment Hub",
+    "sector": "Textiles",
+    "udyamVintageMonths": 12,
+    "gst": { "filingRegularityPct": 55, "turnoverTrend3mPct": 3, "gstr3bOnTimePct": 52, "avgMonthlyTurnover": 300000 },
+    "bank": { "avgMonthlyBalance": 120000, "inflowVolatilityIndex": 62, "inflowOutflowRatio": 0.96, "bounceCount6m": 4 },
+    "epfo": { "headcount": 9, "headcountTrend6mPct": -10 },
+    "tredsUsagePct": 0
+  },
+  {
+    "id": "msme-031",
+    "businessName": "Mysuru Incense Works",
+    "sector": "Manufacturing",
+    "udyamVintageMonths": 24,
+    "gst": { "filingRegularityPct": 67, "turnoverTrend3mPct": 5, "gstr3bOnTimePct": 64, "avgMonthlyTurnover": 180000 },
+    "bank": { "avgMonthlyBalance": 155000, "inflowVolatilityIndex": 48, "inflowOutflowRatio": 1.03, "bounceCount6m": 2 },
+    "epfo": { "headcount": 6, "headcountTrend6mPct": 0 },
+    "tredsUsagePct": 8
+  },
+  {
+    "id": "msme-032",
+    "businessName": "Patna Wholesale Mart",
+    "sector": "Trading",
+    "udyamVintageMonths": 18,
+    "gst": { "filingRegularityPct": 63, "turnoverTrend3mPct": -3, "gstr3bOnTimePct": 60, "avgMonthlyTurnover": 450000 },
+    "bank": { "avgMonthlyBalance": 175000, "inflowVolatilityIndex": 55, "inflowOutflowRatio": 0.99, "bounceCount6m": 4 },
+    "epfo": { "headcount": 5, "headcountTrend6mPct": -5 },
+    "tredsUsagePct": 5
+  },
+  {
+    "id": "msme-033",
+    "businessName": "Udaipur Silver Craft",
+    "sector": "Handicrafts",
+    "udyamVintageMonths": 30,
+    "gst": { "filingRegularityPct": 72, "turnoverTrend3mPct": 6, "gstr3bOnTimePct": 70, "avgMonthlyTurnover": 210000 },
+    "bank": { "avgMonthlyBalance": 245000, "inflowVolatilityIndex": 44, "inflowOutflowRatio": 1.07, "bounceCount6m": 2 },
+    "epfo": { "headcount": 4, "headcountTrend6mPct": 2 },
+    "tredsUsagePct": 12
+  },
+  {
+    "id": "msme-034",
+    "businessName": "Nashik Agri Input Suppliers",
+    "sector": "Trading",
+    "udyamVintageMonths": 22,
+    "gst": { "filingRegularityPct": 69, "turnoverTrend3mPct": 2, "gstr3bOnTimePct": 66, "avgMonthlyTurnover": 580000 },
+    "bank": { "avgMonthlyBalance": 210000, "inflowVolatilityIndex": 50, "inflowOutflowRatio": 1.05, "bounceCount6m": 3 },
+    "epfo": { "headcount": 6, "headcountTrend6mPct": 0 },
+    "tredsUsagePct": 10
+  },
+  {
+    "id": "msme-035",
+    "businessName": "Gaurav Kirana & General Store",
+    "sector": "Trading",
+    "udyamVintageMonths": 8,
+    "gst": { "filingRegularityPct": 38, "turnoverTrend3mPct": -18, "gstr3bOnTimePct": 33, "avgMonthlyTurnover": 85000 },
+    "bank": { "avgMonthlyBalance": 28000, "inflowVolatilityIndex": 78, "inflowOutflowRatio": 0.82, "bounceCount6m": 6 },
+    "epfo": { "headcount": 2, "headcountTrend6mPct": -20 },
+    "tredsUsagePct": 0
+  },
+  {
+    "id": "msme-036",
+    "businessName": "Shiv Shakti Power Looms",
+    "sector": "Textiles",
+    "udyamVintageMonths": 10,
+    "gst": { "filingRegularityPct": 42, "turnoverTrend3mPct": -22, "gstr3bOnTimePct": 38, "avgMonthlyTurnover": 120000 },
+    "bank": { "avgMonthlyBalance": 35000, "inflowVolatilityIndex": 74, "inflowOutflowRatio": 0.78, "bounceCount6m": 7 },
+    "epfo": { "headcount": 4, "headcountTrend6mPct": -25 },
+    "tredsUsagePct": 0
+  },
+  {
+    "id": "msme-037",
+    "businessName": "Arjun Mobile Repair Hub",
+    "sector": "Services",
+    "udyamVintageMonths": 6,
+    "gst": { "filingRegularityPct": 35, "turnoverTrend3mPct": -15, "gstr3bOnTimePct": 30, "avgMonthlyTurnover": 60000 },
+    "bank": { "avgMonthlyBalance": 22000, "inflowVolatilityIndex": 82, "inflowOutflowRatio": 0.75, "bounceCount6m": 8 },
+    "epfo": { "headcount": 2, "headcountTrend6mPct": 0 },
+    "tredsUsagePct": 0
+  },
+  {
+    "id": "msme-038",
+    "businessName": "Priya Sweet Shop & Bakery",
+    "sector": "Food Processing",
+    "udyamVintageMonths": 9,
+    "gst": { "filingRegularityPct": 45, "turnoverTrend3mPct": -12, "gstr3bOnTimePct": 40, "avgMonthlyTurnover": 95000 },
+    "bank": { "avgMonthlyBalance": 32000, "inflowVolatilityIndex": 72, "inflowOutflowRatio": 0.85, "bounceCount6m": 5 },
+    "epfo": { "headcount": 3, "headcountTrend6mPct": -15 },
+    "tredsUsagePct": 0
+  },
+  {
+    "id": "msme-039",
+    "businessName": "Ram Auto & Tyre Workshop",
+    "sector": "Auto Components",
+    "udyamVintageMonths": 12,
+    "gst": { "filingRegularityPct": 40, "turnoverTrend3mPct": -25, "gstr3bOnTimePct": 35, "avgMonthlyTurnover": 110000 },
+    "bank": { "avgMonthlyBalance": 38000, "inflowVolatilityIndex": 70, "inflowOutflowRatio": 0.80, "bounceCount6m": 6 },
+    "epfo": { "headcount": 3, "headcountTrend6mPct": -18 },
+    "tredsUsagePct": 0
+  },
+  {
+    "id": "msme-040",
+    "businessName": "Devi Tailoring & Fashion Unit",
+    "sector": "Services",
+    "udyamVintageMonths": 7,
+    "gst": { "filingRegularityPct": 32, "turnoverTrend3mPct": -10, "gstr3bOnTimePct": 28, "avgMonthlyTurnover": 48000 },
+    "bank": { "avgMonthlyBalance": 18000, "inflowVolatilityIndex": 80, "inflowOutflowRatio": 0.78, "bounceCount6m": 7 },
+    "epfo": { "headcount": 2, "headcountTrend6mPct": 0 },
+    "tredsUsagePct": 0
+  }
+]

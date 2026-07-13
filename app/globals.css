@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -----------------------------------------------------------------------
+   UdyamPulse Design System — CSS Custom Properties
+   Swappable: replace the values below with IDBI brand hex codes.
+   All hues are expressed as HSL triplets for Tailwind compatibility.
+   ----------------------------------------------------------------------- */
+:root {
+  /* Primary — Deep Navy */
+  --navy-50:  220 60% 97%;
+  --navy-100: 220 55% 92%;
+  --navy-200: 220 50% 82%;
+  --navy-300: 220 48% 68%;
+  --navy-400: 220 46% 52%;
+  --navy-500: 220 44% 36%;
+  --navy-600: 220 46% 28%;
+  --navy-700: 220 50% 20%;
+  --navy-800: 220 54% 14%;
+  --navy-900: 220 58% 10%;
+
+  /* Accent — Confident Teal/Emerald (healthy signals) */
+  --teal-50:  168 60% 96%;
+  --teal-100: 168 56% 88%;
+  --teal-200: 168 52% 72%;
+  --teal-400: 168 54% 44%;
+  --teal-500: 168 56% 34%;
+  --teal-600: 168 60% 26%;
+
+  /* Amber — Caution */
+  --amber-100: 38 92% 90%;
+  --amber-400: 38 88% 56%;
+  --amber-500: 38 90% 46%;
+  --amber-600: 38 86% 38%;
+
+  /* Risk — Muted Red */
+  --risk-100: 4 80% 92%;
+  --risk-400: 4 72% 58%;
+  --risk-500: 4 68% 48%;
+  --risk-600: 4 64% 38%;
+
+  /* Success */
+  --success-100: 142 60% 90%;
+  --success-500: 142 58% 38%;
+  --success-600: 142 60% 30%;
+
+  /* Neutrals */
+  --neutral-50:  210 20% 98%;
+  --neutral-100: 210 18% 94%;
+  --neutral-200: 210 16% 88%;
+  --neutral-300: 210 14% 78%;
+  --neutral-400: 210 12% 62%;
+  --neutral-500: 210 10% 46%;
+  --neutral-600: 210 10% 32%;
+  --neutral-700: 210 12% 22%;
+  --neutral-800: 210 14% 14%;
+  --neutral-900: 210 16% 8%;
+
+  /* ShadCN base tokens */
+  --background: 210 20% 98%;
+  --foreground: 220 50% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 50% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 220 50% 12%;
+  --primary: 220 46% 28%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 210 18% 94%;
+  --secondary-foreground: 220 46% 28%;
+  --muted: 210 18% 94%;
+  --muted-foreground: 210 10% 46%;
+  --accent: 168 56% 34%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 4 68% 48%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 210 16% 88%;
+  --input: 210 16% 88%;
+  --ring: 220 46% 28%;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+  }
+}
+
+/* -----------------------------------------------------------------------
+   Band colour utilities — used by score gauge + table badges
+   ----------------------------------------------------------------------- */
+.band-prime         { @apply bg-teal-600 text-white; }
+.band-bankable      { @apply bg-blue-600 text-white; }
+.band-emerging      { @apply bg-amber-500 text-white; }
+.band-risk          { @apply bg-red-600 text-white; }
+
+/* Score gauge animation */
+@keyframes scoreClimb {
+  from { stroke-dashoffset: var(--dash-start); }
+  to   { stroke-dashoffset: var(--dash-end); }
+}
+.animate-score-climb {
+  animation: scoreClimb 1.4s cubic-bezier(0.22, 0.68, 0, 1.2) forwards;
+}
+
+/* Vital bar fill animation */
+@keyframes barFill {
+  from { width: 0%; }
+  to   { width: var(--bar-target); }
+}
+.animate-bar-fill {
+  animation: barFill 0.8s cubic-bezier(0.22, 0.68, 0, 1.2) forwards;
+}
